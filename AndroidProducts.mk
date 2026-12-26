@@ -4,9 +4,9 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/lineage_nashc.mk
+    $(LOCAL_DIR)/infinity_nashc.mk
 
 COMMON_LUNCH_CHOICES := \
-    lineage_nashc-cp2a-user \
-    lineage_nashc-cp2a-userdebug \
-    lineage_nashc-cp2a-eng
+    infinity_nashc-user \
+    infinity_nashc-userdebug \
+    infinity_nashc-eng
