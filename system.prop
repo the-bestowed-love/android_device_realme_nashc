@@ -10,7 +10,13 @@ persist.dbg.volte_avail_ovr=1
 persist.dbg.wfc_avail_ovr=0
 
 # SystemUI
-persist.sysui.disableBlur=true
+persist.sysui.disableBlur=false
+
+# Infinity X
+ro.product.marketname=Realme 8
+ro.infinity.soc=MediaTek Helio G95
+ro.infinity.battery=5000 mAh
+ro.infinity.camera=64MP + 8MP + 2MP + 2MP
 
 # Zygote
 zygote.critical_window.minute=10
